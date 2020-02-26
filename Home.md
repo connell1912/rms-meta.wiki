@@ -10,3 +10,10 @@
 
 # What is Revature RMS?
 The Revature Resource Management System(RMS) enables the organization to manage facility, infrastruc
+
+#What is an RMS for?
+
+#What problem does RMS solve?
+
+#How does Revature RMS accomplish its goals?
+![RMS flow](https://cdn.discordapp.com/attachments/682251348552843300/682251403883708497/Screen_Shot_2020-02-26_at_10.42.54_AM.png)
