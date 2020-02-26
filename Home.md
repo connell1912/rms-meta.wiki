@@ -6,7 +6,7 @@
 5. How does Revature RMS accomplish its goals?
 
 # What is [Revature](https://revature.com/join-our-team/?gclid=CjwKCAiAy9jyBRA6EiwAeclQhIYoA619qDRp0I35YtzCe9Zpx6hKUlyOuDgAJYa2w1xwcZncSLvdtBoCYW8QAvD_BwE)?
-R
+Revature is a full
 
 # What is Revature RMS?
 The Revature Resource Management System(RMS) enables the organization to manage facility, infrastruc
