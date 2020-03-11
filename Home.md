@@ -15,3 +15,6 @@ The Revature Resource Management System(RMS) enables the organization to manage 
 ![RMS flow](https://cdn.discordapp.com/attachments/682251348552843300/682251403883708497/Screen_Shot_2020-02-26_at_10.42.54_AM.png)
 
 ![architecture](https://cdn.discordapp.com/attachments/686602349652738048/686667966141693969/unknown.png)
+
+## Contents
+* [RMS - UI](https://github.com/connell1912/rms-ui/wiki)
